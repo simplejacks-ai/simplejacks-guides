@@ -2,7 +2,7 @@
   "mcpServers": {
     "simplejacks-hub": {
       "type": "http",
-      "url": "https://simplejacks.ai/api/mcp"
+      "url": "https://simplejacks.ai/api/mcp/"
     }
   }
 }
