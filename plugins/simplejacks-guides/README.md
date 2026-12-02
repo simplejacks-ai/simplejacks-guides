@@ -1,6 +1,6 @@
 # simplejacks-guides
 
-Search published Simple Jacks educational guides, fetch cited chapters and obtain owner workbook templates. This plugin connects the public guide hub; use run_guide_scenario for supported illustrative arithmetic with explicit supplied inputs.
+Search published Simple Jacks educational guides, fetch cited chapters and obtain owner workbook templates. This plugin connects the public guide hub; use summarize_guide for supported illustrative arithmetic with explicit supplied inputs.
 
 In Claude Code, add the curated marketplace, then install this plugin:
 
