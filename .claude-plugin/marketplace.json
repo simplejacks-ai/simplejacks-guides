@@ -1,0 +1,19 @@
+{
+  "name": "simplejacks-guides",
+  "description": "Search published Simple Jacks guides and connect to their domain tools.",
+  "owner": {
+    "name": "Simple Jacks"
+  },
+  "plugins": [
+    {
+      "name": "simplejacks-guides",
+      "source": "./plugins/simplejacks-guides",
+      "description": "Search published Simple Jacks guides and connect to their domain tools."
+    },
+    {
+      "name": "simplejacks-ca-workflows",
+      "source": "./plugins/simplejacks-ca-workflows",
+      "description": "Review California software quotes, triage AP spending, audit invoices and prepare seller workpapers."
+    }
+  ]
+}

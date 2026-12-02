@@ -1,0 +1,8 @@
+{
+  "name": "simplejacks-guides",
+  "version": "1.3.0",
+  "description": "Search published Simple Jacks guides and connect to their domain tools.",
+  "author": {
+    "name": "Simple Jacks"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "simplejacks-hub": {
+      "type": "http",
+      "url": "https://simplejacks.ai/api/mcp"
+    },
+    "plain-statute-ca": {
+      "type": "http",
+      "url": "https://app.ca-software-tax.guides.simplejacks.ai/api/mcp"
+    }
+  }
+}
