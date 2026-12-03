@@ -4,5 +4,8 @@
   "description": "Review California software quotes, triage AP spending, audit invoices and prepare seller workpapers.",
   "author": {
     "name": "Simple Jacks"
-  }
+  },
+  "homepage": "https://simplejacks.ai/developers/",
+  "privacyPolicyUrl": "https://simplejacks.ai/legal/#privacy",
+  "icon": "./.claude-plugin/icon.png"
 }

@@ -4,5 +4,8 @@
   "description": "Search published Simple Jacks guides and connect to their domain tools.",
   "author": {
     "name": "Simple Jacks"
-  }
+  },
+  "homepage": "https://simplejacks.ai/developers/",
+  "privacyPolicyUrl": "https://simplejacks.ai/legal/#privacy",
+  "icon": "./.claude-plugin/icon.png"
 }
